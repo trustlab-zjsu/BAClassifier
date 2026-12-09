@@ -43,8 +43,6 @@ The dataset can be found in [dataset directory](https://github.com/AwesomeHuang/
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1109/ICDE55515.2023.00137) · [Google Scholar](https://scholar.google.com/scholar?q=%22Demystifying+Bitcoin+Address+Behavior+via+Graph+Neural+Networks%22)
 
 ```bibtex
