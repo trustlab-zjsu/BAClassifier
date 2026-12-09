@@ -43,15 +43,17 @@ The dataset can be found in [dataset directory](https://github.com/AwesomeHuang/
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1109/ICDE55515.2023.00137).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1109/ICDE55515.2023.00137) · [Google Scholar](https://scholar.google.com/scholar?q=%22Demystifying+Bitcoin+Address+Behavior+via+Graph+Neural+Networks%22)
 
 ```bibtex
 @inproceedings{huang2023demystifying,
-  title = {Demystifying {Bitcoin} Address Behavior via Graph Neural Networks},
-  author = {Huang, Zhengjie and Huang, Yunyang and Qian, Peng and Chen, Jianhai and He, Qinming},
-  booktitle = {2023 IEEE 39th International Conference on Data Engineering (ICDE)},
-  year = {2023},
-  pages = {1747--1760},
-  doi = {10.1109/ICDE55515.2023.00137}
+  title={Demystifying bitcoin address behavior via graph neural networks},
+  author={Huang, Zhengjie and Huang, Yunyang and Qian, Peng and Chen, Jianhai and He, Qinming},
+  booktitle={2023 IEEE 39th International Conference on Data Engineering (ICDE)},
+  pages={1747--1760},
+  year={2023},
+  organization={IEEE}
 }
 ```
